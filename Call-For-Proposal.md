@@ -9,3 +9,16 @@
 
 * [Propose a new talk](https://github.com/parisp2p/community/issues/new?labels=talk&template=talk_proposal.md&title=%5BTalk+Proposal%5D+%3Ctitle%3E)
 * _Propose a new workshop (TODO)_
+
+## Riders
+
+### Talk Rider
+
+* Introduction slide: the staff needs 1 slide to introduce the talk
+* Duration: <20 minutes
+* Talk slides: recommended
+
+### Workshop Rider
+
+* Introduction slide: the staff needs 1 slide to introduce the talk
+* Duration: no time-limit
