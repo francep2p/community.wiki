@@ -8,7 +8,7 @@
 ## Make a new proposal
 
 * [Propose a new talk](https://github.com/parisp2p/community/issues/new?labels=talk&template=talk_proposal.md&title=%5BTalk+Proposal%5D+%3Ctitle%3E)
-* _Propose a new workshop (TODO)_
+* [Propose a new workshop](https://github.com/parisp2p/community/issues/new?labels=workshop&template=workshop_proposal.md&title=%5BWorkshop+Proposal%5D+%3Ctitle%3E)
 
 ## Riders
 
