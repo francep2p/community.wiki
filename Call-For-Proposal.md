@@ -2,6 +2,7 @@
 
 ## List and vote for existing proposals
 
+* [Kanban of proposals](https://github.com/orgs/parisp2p/projects/1)
 * [Talks](https://github.com/parisp2p/community/issues?q=is%3Aissue+is%3Aopen+label%3Atalk)
 * [Workshops](https://github.com/parisp2p/community/issues?q=is%3Aissue+is%3Aopen+label%3Aworkshop)
 
